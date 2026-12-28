@@ -21,6 +21,8 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Jarvis AI command center for Software Vala: live stats, brands, agents and insights." },
       { property: "og:title", content: "Jarvis Dashboard — Software Vala" },
       { property: "og:description", content: "Jarvis AI command center for Software Vala." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Dashboard,
@@ -227,8 +229,7 @@ function Dashboard() {
                 </div>
 
                 {/* Jarvis core */}
-                <div className="relative overflow-hidden rounded-lg" onMouseMove={(e) => { const b = e.currentTarget.getBoundingClientRect(); setTilt([(e.clientX - b.left) / b.width - 0.5, (e.clientY - b.top) / b.height - 0.5]); }} onMouseLeave={() => setTilt([0, 0])}>
-                  <JarvisCore state={core} tilt={tilt} override={lookOverride} theme={agentTheme ? AGENT_DRESS_CODE[agentTheme] ?? null : null} />
+                <div className="relative min-w-0 overflow-hidden rounded-lg" onMouseMove={(e) => { const b = e.currentTarget.getBoundingClientRect(); setTilt([(e.clientX - b.left) / b.width - 0.5, (e.clientY - b.top) / b.height - 0.5]); }} onMouseLeave={() => setTilt([0, 0])}>
                   <div className="relative text-center">
                     <div className="pt-3 font-display text-3xl font-black tracking-[0.3em] text-primary glow-text">AYRA</div>
                     <div className="font-display text-[10px] tracking-[0.3em] text-accent">AI COMMAND CENTER</div>
@@ -241,6 +242,9 @@ function Dashboard() {
                         <span className="mr-1 font-display text-[10px] tracking-widest text-accent">AYRA:</span>{reply}
                       </div>
                     )}
+                  </div>
+                  <div className="relative mt-3 h-[360px] overflow-hidden rounded border border-border sm:h-[400px]" aria-label="AYRA office portrait">
+                    <JarvisCore state={core} tilt={tilt} override={lookOverride} theme={agentTheme ? AGENT_DRESS_CODE[agentTheme] ?? null : null} />
                   </div>
                   <div className="relative flex justify-between p-3">
                     {[["DATA INPUTS", inputs], ["AI OUTPUTS", outputs]].map(([title, list], k) => (

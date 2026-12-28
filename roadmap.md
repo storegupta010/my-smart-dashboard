@@ -1,5 +1,8 @@
 # Roadmap — AYRA avatar upgrade
 
+- [x] Add a realistic office setting with an adaptive AYRA portrait frame.
+- [x] Verify office, outfit switching and frame on desktop and mobile.
+
 - [x] View all reference photos (24 unique: white-haired female robot, "ZINRA" label)
 - [x] Generate front-facing AYRA portrait (cyan, matches dashboard palette)
 - [x] Relabel 13 best looks ZINRA → AYRA, crop watermark strips (src/assets/ayra-*.jpg)
