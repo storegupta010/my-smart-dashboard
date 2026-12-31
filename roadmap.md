@@ -1,6 +1,7 @@
 # Roadmap — AYRA avatar upgrade
 
 - [ ] Audit the existing frontend end-to-end; repair verified broken or incomplete interactions and report fixed, verified, pending and blocked items.
+- [ ] Refine the existing palette and UI depth with subtle, premium richness while preserving the established visual identity.
 
 - [x] Add a realistic office setting with an adaptive AYRA portrait frame.
 - [x] Verify office, outfit switching and frame on desktop and mobile.
